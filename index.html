@@ -8,7 +8,7 @@
   <title>Dhanlaxmi Cargo Services | Heavy Cargo Transportation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -18,7 +18,7 @@
       <img src="assets/images/logocopy.png" alt="Dhanlaxmi Cargo Services">
     </a>
 
-    <a class="header-phone mobile-header-phone" href="#contact" aria-label="View contact options">
+    <a class="header-phone mobile-header-phone" href="tel:+919860048108" aria-label="Call Dhanlaxmi Cargo">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M5 3.5h3.2l1.5 4.2-2 1.5a15 15 0 0 0 7.1 7.1l1.5-2 4.2 1.5v3.2a1.5 1.5 0 0 1-1.6 1.5A17.5 17.5 0 0 1 3.5 5.1 1.5 1.5 0 0 1 5 3.5Z"></path>
       </svg>
@@ -32,9 +32,10 @@
     <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
       <a href="#about">About us</a>
       <a href="#services">Services</a>
+      <a href="#routes">Routes</a>
       <a href="#fleet">Our fleet</a>
       <a href="#contact">Contact</a>
-      <a class="header-phone" href="#contact" aria-label="View contact options">
+      <a class="header-phone" href="tel:+919860048108" aria-label="Call Dhanlaxmi Cargo">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M5 3.5h3.2l1.5 4.2-2 1.5a15 15 0 0 0 7.1 7.1l1.5-2 4.2 1.5v3.2a1.5 1.5 0 0 1-1.6 1.5A17.5 17.5 0 0 1 3.5 5.1 1.5 1.5 0 0 1 5 3.5Z"></path>
         </svg>
@@ -49,7 +50,7 @@
     <section class="hero" id="home">
       <div class="hero-content">
         <p class="eyebrow eyebrow-orange">Heavy cargo. Clear commitment.</p>
-        <h1>Big cargo.<br> Bigger<br class="mobile-break"> commitment.</h1>
+        <h1>Big cargo.<br> <span class="hero-title-accent">Bigger<br class="mobile-break"> commitment.</span></h1>
         <p class="hero-description">Dependable heavy cargo transportation.<br> Built around your business. Driven by purpose.</p>
         <div class="hero-actions">
           <a class="button" href="#enquiry-form">Discuss your shipment <span aria-hidden="true">→</span></a>
@@ -60,6 +61,7 @@
 
     <figure class="hero-image">
       <img src="assets/images/Highway%20cargo%20photography.png" alt="Heavy-duty Dhanlaxmi cargo truck carrying steel on the highway">
+      <span class="hero-image-tag">Built for the long haul <span aria-hidden="true">↗</span></span>
       <figcaption>
         <span>Dhanlaxmi Cargo</span>
         <span>Moving what matters to your business.</span>
@@ -75,6 +77,169 @@
         <div class="stat">
           <strong>~25 t</strong>
           <span>Capacity per vehicle</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-labelledby="quote-title">
+      <div class="content-width quote-inner">
+        <div class="quote-card">
+          <div class="quote-heading">
+            <span class="quote-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M5 13h23v20H5zM28 20h8l7 8v5H28z"></path>
+                <path d="M33 20v8h10M12 37a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm21 0a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"></path>
+                <path d="M9 19h10M9 24h7"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="eyebrow">Plan your next move</p>
+              <h2 id="quote-title">Get a transport quote</h2>
+              <p>Share your route and cargo details. Our team will help with the next step.</p>
+            </div>
+          </div>
+          <form class="quote-form" id="quote-form">
+            <label class="quote-field">
+              <span class="visually-hidden">Pickup location</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+              <select name="pickup" required aria-label="Pickup location">
+                <option value="" selected disabled>Pickup location</option>
+                <option value="Ichalkaranji">Ichalkaranji</option>
+                <option value="Surat">Surat</option>
+                <option value="Ahmedabad">Ahmedabad</option>
+                <option value="Belagavi">Belagavi</option>
+                <option value="Dharwad">Dharwad</option>
+                <option value="Other location">Other location</option>
+              </select>
+            </label>
+            <label class="quote-field">
+              <span class="visually-hidden">Delivery location</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+              <select name="delivery" required aria-label="Delivery location">
+                <option value="" selected disabled>Delivery location</option>
+                <option value="Ichalkaranji">Ichalkaranji</option>
+                <option value="Surat">Surat</option>
+                <option value="Ahmedabad">Ahmedabad</option>
+                <option value="Belagavi">Belagavi</option>
+                <option value="Dharwad">Dharwad</option>
+                <option value="Other location">Other location</option>
+              </select>
+            </label>
+            <label class="quote-field">
+              <span class="visually-hidden">Cargo type</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path>
+                <path d="m4.5 7.7 7.5 4.4 7.5-4.4M12 12v9"></path>
+              </svg>
+              <select name="cargoType" required aria-label="Cargo type">
+                <option value="" selected disabled>Cargo type</option>
+                <option value="Steel">Steel</option>
+                <option value="Cement">Cement</option>
+                <option value="Machinery">Machinery</option>
+                <option value="Construction materials">Construction materials</option>
+                <option value="Industrial goods">Industrial goods</option>
+                <option value="Other cargo">Other cargo</option>
+              </select>
+            </label>
+            <label class="quote-field quote-weight">
+              <span class="visually-hidden">Approximate weight in tonnes</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 8h14l2 12H3L5 8Z"></path>
+                <path d="M9 8a3 3 0 0 1 6 0"></path>
+              </svg>
+              <input name="weight" type="number" min="0.1" step="0.1" inputmode="decimal" placeholder="Approx. weight (tonnes)" required>
+            </label>
+            <button class="button quote-submit" type="submit">Continue enquiry <span aria-hidden="true">→</span></button>
+            <p class="quote-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="routes-section" id="routes">
+      <div class="content-width routes-inner">
+        <div class="routes-copy">
+          <p class="eyebrow">Network / Main corridors</p>
+          <h2>Our main routes.<br><span>Connecting the west.</span></h2>
+          <p class="routes-intro">Our main corridors connect Ichalkaranji, Surat, Ahmedabad, Belagavi and Dharwad. Select a route to see it highlighted on the map.</p>
+          <p class="route-demo-note"><span aria-hidden="true">●</span> Route lines are illustrative and not to scale. Contact our team to confirm service availability and schedules.</p>
+          <div class="route-list" role="group" aria-label="Choose a main cargo route">
+            <button class="route-button is-active" type="button" data-route-id="ichalkaranji-surat" aria-pressed="true">
+              <span class="route-index">01</span>
+              <span class="route-pair"><strong>Ichalkaranji</strong><span>to</span><strong>Surat</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="ichalkaranji-ahmedabad" aria-pressed="false">
+              <span class="route-index">02</span>
+              <span class="route-pair"><strong>Ichalkaranji</strong><span>to</span><strong>Ahmedabad</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="surat-belagavi" aria-pressed="false">
+              <span class="route-index">03</span>
+              <span class="route-pair"><strong>Surat</strong><span>to</span><strong>Belagavi</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="ahmedabad-belagavi" aria-pressed="false">
+              <span class="route-index">04</span>
+              <span class="route-pair"><strong>Ahmedabad</strong><span>to</span><strong>Belagavi</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="surat-dharwad" aria-pressed="false">
+              <span class="route-index">05</span>
+              <span class="route-pair"><strong>Surat</strong><span>to</span><strong>Dharwad</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="ahmedabad-dharwad" aria-pressed="false">
+              <span class="route-index">06</span>
+              <span class="route-pair"><strong>Ahmedabad</strong><span>to</span><strong>Dharwad</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="ichalkaranji-dharwad" aria-pressed="false">
+              <span class="route-index">07</span>
+              <span class="route-pair"><strong>Ichalkaranji</strong><span>to</span><strong>Dharwad</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="route-button" type="button" data-route-id="ichalkaranji-belagavi" aria-pressed="false">
+              <span class="route-index">08</span>
+              <span class="route-pair"><strong>Ichalkaranji</strong><span>to</span><strong>Belagavi</strong></span>
+              <span class="route-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="route-map" aria-label="Illustrative map of main cargo routes in western India">
+          <div class="map-heading">
+            <span>India / Main corridors</span>
+            <span class="map-status"><i aria-hidden="true"></i> 8 main routes</span>
+          </div>
+          <svg class="india-map" viewBox="0 0 560 600" role="img" aria-labelledby="india-map-title india-map-description">
+            <title id="india-map-title">Main cargo routes in western India</title>
+            <desc id="india-map-description">India outline traced from the supplied reference image, with main corridors linking Ichalkaranji, Surat, Ahmedabad, Belagavi and Dharwad. Routes are illustrative and not to scale.</desc>
+            <path class="india-shape" d="M 157.1 23.1 L 161.8 23.1 L 171.1 27.8 L 181.9 40.2 L 185.0 40.2 L 188.1 43.3 L 188.1 46.4 L 192.8 51.0 L 197.4 51.0 L 202.1 57.2 L 206.7 57.2 L 219.1 49.5 L 228.4 49.5 L 230.0 47.9 L 236.2 47.9 L 245.5 54.1 L 243.9 63.4 L 234.6 77.4 L 231.5 80.5 L 225.3 78.9 L 222.2 82.0 L 223.8 85.1 L 222.2 94.4 L 230.0 100.6 L 231.5 109.9 L 228.4 113.0 L 223.8 113.0 L 217.6 109.9 L 216.0 117.7 L 220.7 128.5 L 220.7 133.2 L 256.3 158.0 L 253.2 162.6 L 247.0 165.7 L 242.4 184.3 L 247.0 189.0 L 261.0 193.6 L 270.3 202.9 L 276.5 206.0 L 287.3 207.6 L 295.1 213.8 L 302.8 213.8 L 307.5 210.7 L 313.7 210.7 L 319.9 213.8 L 327.6 223.1 L 347.8 227.7 L 358.6 227.7 L 374.1 230.8 L 380.3 226.2 L 381.9 221.5 L 377.2 207.6 L 380.3 201.4 L 378.8 196.7 L 383.4 195.2 L 386.5 196.7 L 388.1 213.8 L 391.2 216.9 L 400.5 220.0 L 409.8 220.0 L 416.0 216.9 L 443.9 215.3 L 445.4 213.8 L 445.4 202.9 L 440.8 198.3 L 436.1 198.3 L 434.6 195.2 L 450.1 195.2 L 451.6 189.0 L 462.5 179.7 L 462.5 176.6 L 471.8 176.6 L 474.9 173.5 L 478.0 164.2 L 493.5 167.3 L 499.7 161.1 L 505.9 159.5 L 510.5 168.8 L 507.4 175.0 L 510.5 178.1 L 521.4 178.1 L 524.5 181.2 L 519.8 187.4 L 521.4 198.3 L 507.4 196.7 L 499.7 207.6 L 491.9 213.8 L 491.9 226.2 L 485.7 238.6 L 484.2 257.2 L 478.0 266.5 L 470.2 266.5 L 467.1 269.6 L 468.7 271.1 L 468.7 283.5 L 464.0 288.2 L 464.0 295.9 L 465.6 297.5 L 464.0 308.3 L 460.9 305.2 L 459.4 291.3 L 454.7 277.3 L 448.5 271.1 L 442.3 277.3 L 440.8 285.1 L 442.3 286.6 L 434.6 278.9 L 434.6 271.1 L 445.4 266.5 L 451.6 257.2 L 453.2 249.4 L 450.1 244.8 L 442.3 243.2 L 440.8 244.8 L 411.3 246.3 L 408.2 230.8 L 398.9 229.3 L 394.3 226.2 L 378.8 229.3 L 377.2 235.5 L 392.7 247.9 L 388.1 249.4 L 378.8 258.7 L 378.8 263.4 L 389.6 269.6 L 388.1 280.4 L 394.3 291.3 L 394.3 300.6 L 397.4 311.4 L 381.9 314.5 L 364.8 323.8 L 363.3 325.4 L 363.3 340.9 L 355.5 350.2 L 344.7 354.8 L 340.0 354.8 L 332.3 362.6 L 323.0 376.5 L 316.8 382.7 L 309.0 385.8 L 304.4 392.0 L 304.4 395.1 L 288.9 407.5 L 284.2 418.4 L 270.3 419.9 L 264.1 426.1 L 264.1 429.2 L 254.8 430.8 L 248.6 435.4 L 245.5 443.2 L 245.5 461.8 L 250.1 474.2 L 250.1 483.5 L 239.3 503.6 L 240.8 531.5 L 231.5 531.5 L 222.2 547.0 L 223.8 551.7 L 211.4 554.8 L 208.3 557.9 L 206.7 565.6 L 203.6 570.3 L 197.4 573.4 L 188.1 570.3 L 178.8 561.0 L 174.2 551.7 L 169.5 528.4 L 163.3 512.9 L 160.2 506.7 L 150.9 497.4 L 146.3 488.1 L 140.1 457.1 L 123.0 427.7 L 115.3 382.7 L 110.6 367.2 L 110.6 351.7 L 115.3 340.9 L 110.6 330.0 L 112.2 322.3 L 109.1 309.9 L 106.0 308.3 L 101.3 313.0 L 99.8 328.5 L 96.7 331.6 L 76.5 337.8 L 71.9 336.2 L 45.5 309.9 L 45.5 306.8 L 59.5 306.8 L 65.7 303.7 L 70.3 295.9 L 67.2 292.8 L 50.2 294.4 L 36.2 282.0 L 33.1 275.8 L 34.7 274.2 L 42.4 275.8 L 44.0 271.1 L 59.5 271.1 L 65.7 274.2 L 70.3 269.6 L 79.6 272.7 L 84.3 268.0 L 85.8 258.7 L 81.2 246.3 L 76.5 240.1 L 71.9 238.6 L 73.4 226.2 L 68.8 221.5 L 65.7 221.5 L 61.0 216.9 L 61.0 213.8 L 76.5 198.3 L 79.6 198.3 L 84.3 206.0 L 99.8 202.9 L 126.1 176.6 L 130.8 164.2 L 138.5 161.1 L 143.2 156.4 L 152.5 137.8 L 152.5 127.0 L 163.3 122.3 L 168.0 117.7 L 163.3 111.5 L 147.8 105.3 L 137.0 97.5 L 135.4 94.4 L 137.0 72.7 L 146.3 66.5 L 149.4 60.3 L 133.9 46.4 L 126.1 44.8 L 123.0 41.7 L 130.8 32.4 L 157.1 23.1 Z"></path>
+            <path class="route-path is-active" data-map-route="ichalkaranji-surat" d="M137.9 402.8C116 374 107 342 110.1 311.6"></path>
+            <path class="route-path" data-map-route="ichalkaranji-ahmedabad" d="M137.9 402.8C102 360 94 315 105.6 273.9"></path>
+            <path class="route-path" data-map-route="surat-belagavi" d="M110.1 311.6C118 348 137 385 138.5 419.9"></path>
+            <path class="route-path" data-map-route="ahmedabad-belagavi" d="M105.6 273.9C133 320 153 369 138.5 419.9"></path>
+            <path class="route-path" data-map-route="surat-dharwad" d="M110.1 311.6C135 348 158 389 147.3 427.8"></path>
+            <path class="route-path" data-map-route="ahmedabad-dharwad" d="M105.6 273.9C144 320 172 372 147.3 427.8"></path>
+            <path class="route-path" data-map-route="ichalkaranji-dharwad" d="M137.9 402.8C145 410 151 419 147.3 427.8"></path>
+            <path class="route-path" data-map-route="ichalkaranji-belagavi" d="M137.9 402.8C136 408 137 414 138.5 419.9"></path>
+            <g class="map-city map-city-hub" transform="translate(137.9 402.8)"><circle r="5"></circle><text x="12" y="-11">ICHALKARANJI</text></g>
+            <g class="map-city" transform="translate(110.1 311.6)"><circle r="5"></circle><text x="-12" y="-12" text-anchor="end">SURAT</text></g>
+            <g class="map-city" transform="translate(105.6 273.9)"><circle r="5"></circle><text x="12" y="-11">AHMEDABAD</text></g>
+            <g class="map-city" transform="translate(138.5 419.9)"><circle r="5"></circle><text x="-12" y="20" text-anchor="end">BELAGAVI</text></g>
+            <g class="map-city" transform="translate(147.3 427.8)"><circle r="5"></circle><text x="12" y="-8">DHARWAD</text></g>
+          </svg>
+          <div class="map-footer">
+            <span><i aria-hidden="true"></i> Selected corridor</span>
+            <span>Schematic / Not to scale</span>
+          </div>
         </div>
       </div>
     </section>
@@ -169,18 +334,18 @@
           <h2>A little clarity.<br>A better start.</h2>
         </div>
         <div class="faq-list">
-          <article class="faq-item">
-            <h3>How much can a vehicle carry?</h3>
+          <details class="faq-item" open>
+            <summary><h3>How much can a vehicle carry?</h3><span class="faq-toggle" aria-hidden="true"></span></summary>
             <p>Our vehicles have an approximate carrying capacity of 25 tonnes each. Share your load details so the team can assess the requirement.</p>
-          </article>
-          <article class="faq-item">
-            <h3>What should I include in my enquiry?</h3>
+          </details>
+          <details class="faq-item">
+            <summary><h3>What should I include in my enquiry?</h3><span class="faq-toggle" aria-hidden="true"></span></summary>
             <p>Your cargo type and weight, pickup and delivery locations, preferred date and contact details.</p>
-          </article>
-          <article class="faq-item">
-            <h3>Can I discuss a specific route?</h3>
+          </details>
+          <details class="faq-item">
+            <summary><h3>Can I discuss a specific route?</h3><span class="faq-toggle" aria-hidden="true"></span></summary>
             <p>Yes. Share your pickup point and destination with the team to discuss your shipment requirements.</p>
-          </article>
+          </details>
         </div>
       </div>
     </section>
@@ -191,6 +356,15 @@
         <h2>Let’s move<br>your business<br>forward.</h2>
         <p>Tell us a little about your shipment.<br>Let’s work out the way forward, together.</p>
         <p class="contact-note">Heavy cargo. Human conversations.</p>
+        <div class="contact-direct">
+          <a class="contact-direct-phone" href="tel:+919860048108">
+            <span>Call our team</span>
+            <strong>+91 98600 48108</strong>
+          </a>
+          <a class="contact-direct-whatsapp" href="https://wa.me/919860048108" target="_blank" rel="noopener noreferrer">
+            WhatsApp us <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
       <form class="enquiry-form" id="enquiry-form">
         <h3>Tell us about your shipment</h3>
@@ -233,6 +407,7 @@
       <nav class="footer-navigation" aria-label="Footer navigation">
         <a href="#about">About us</a>
         <a href="#services">Services</a>
+        <a href="#routes">Routes</a>
         <a href="#fleet">Our fleet</a>
         <a href="#enquiry-form">Enquire</a>
       </nav>
@@ -241,13 +416,13 @@
   </footer>
 
   <nav class="mobile-contact-bar" aria-label="Quick contact">
-    <a href="#contact" aria-label="Call Dhanlaxmi Cargo">
+    <a href="tel:+919860048108" aria-label="Call Dhanlaxmi Cargo at +91 98600 48108">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M5 3.5h3.2l1.5 4.2-2 1.5a15 15 0 0 0 7.1 7.1l1.5-2 4.2 1.5v3.2a1.5 1.5 0 0 1-1.6 1.5A17.5 17.5 0 0 1 3.5 5.1 1.5 1.5 0 0 1 5 3.5Z"></path>
       </svg>
       <span>Call</span>
     </a>
-    <a href="#contact" aria-label="WhatsApp Dhanlaxmi Cargo">
+    <a href="https://wa.me/919860048108" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Dhanlaxmi Cargo at +91 98600 48108">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.9a8.2 8.2 0 1 1 16-3.4Z"></path>
         <path d="M8.2 7.7c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .5l-.5.7c-.2.2-.2.4 0 .6.6 1.1 1.5 2 2.7 2.6.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.5-1.1-.1-2.5-.7-3.9-1.9-1.2-1.1-2.1-2.5-2.3-3.5-.2-1 .1-1.9.5-2.5Z"></path>

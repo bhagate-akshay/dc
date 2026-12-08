@@ -35,8 +35,21 @@ document.addEventListener("keydown", (event) => {
 
 enquiryForm.addEventListener("submit", (event) => {
   event.preventDefault();
+  const enquiryDetails = new FormData(enquiryForm);
+  const message = [
+    "Hello Dhanlaxmi Cargo, I would like to enquire about a shipment.",
+    "",
+    `Name: ${enquiryDetails.get("name")}`,
+    `Mobile: ${enquiryDetails.get("phone")}`,
+    `Pickup: ${enquiryDetails.get("pickup")}`,
+    `Delivery: ${enquiryDetails.get("delivery")}`,
+    `Cargo: ${enquiryDetails.get("cargo")}`
+  ].join("\n");
+  const whatsappUrl = `https://wa.me/919860048108?text=${encodeURIComponent(message)}`;
+
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   formStatus.textContent =
-    "This enquiry form is not connected yet. Please configure a recipient to receive submissions.";
+    "Your enquiry is ready in WhatsApp. Review the details and tap Send to submit it.";
 });
 
 quoteForm.addEventListener("submit", (event) => {

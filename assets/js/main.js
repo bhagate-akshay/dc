@@ -4,6 +4,8 @@ const enquiryForm = document.querySelector("#enquiry-form");
 const formStatus = document.querySelector(".form-status");
 const quoteForm = document.querySelector("#quote-form");
 const quoteStatus = document.querySelector(".quote-status");
+const gstinCopyButton = document.querySelector(".copy-gstin-button");
+const gstinCopyStatus = document.querySelector(".gstin-copy-status");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 menuToggle.addEventListener("click", () => {
@@ -33,6 +35,24 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+gstinCopyButton.addEventListener("click", async () => {
+  const gstin = document.querySelector(".contact-gstin strong").textContent;
+
+  if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+    gstinCopyStatus.textContent =
+      "Clipboard access is unavailable. Select and copy the GSTIN manually.";
+    return;
+  }
+
+  try {
+    await navigator.clipboard.writeText(gstin);
+    gstinCopyStatus.textContent = "GSTIN copied to clipboard.";
+  } catch {
+    gstinCopyStatus.textContent =
+      "Could not copy GSTIN. Select and copy the number manually.";
+  }
+});
+
 enquiryForm.addEventListener("submit", (event) => {
   event.preventDefault();
   const enquiryDetails = new FormData(enquiryForm);
@@ -45,7 +65,7 @@ enquiryForm.addEventListener("submit", (event) => {
     `Delivery: ${enquiryDetails.get("delivery")}`,
     `Cargo: ${enquiryDetails.get("cargo")}`
   ].join("\n");
-  const whatsappUrl = `https://wa.me/919860048108?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/917757008610?text=${encodeURIComponent(message)}`;
 
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   formStatus.textContent =
